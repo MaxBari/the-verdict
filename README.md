@@ -69,6 +69,11 @@ Puis ouvrir `http://<adresse-ip>:8787` dans Chrome sur le téléphone.
 
 ## 4. Mettre en ligne pour l'iPad
 
+> **Version en ligne actuelle :** <https://maxbari.github.io/the-verdict/>
+> (GitHub Pages, dépôt `MaxBari/the-verdict`). Pour la mettre à jour après une
+> modification : `git add -A && git commit -m "Mise à jour" && git push`
+> depuis le dossier `the-verdict`.
+
 Pour que l'application s'ouvre **depuis l'écran d'accueil de l'iPad**, il faut
 une adresse en `https`. Le plus simple, sans ligne de commande :
 
